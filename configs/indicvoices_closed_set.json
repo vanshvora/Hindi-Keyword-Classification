@@ -1,0 +1,31 @@
+{
+  "delivery": "indicvoices_parts",
+  "labels": {
+    "haan": ["हाँ", "हां"],
+    "nahin": ["नहीं"],
+    "achha": ["अच्छा"],
+    "kya": ["क्या"],
+    "shuru": ["शुरू"],
+    "dhanyavaad": ["धन्यवाद"],
+    "band": ["बंद", "बन्द"],
+    "ruko": ["रुको"],
+    "namaste": ["नमस्ते"]
+  },
+  "non_commands": [],
+  "columns": {
+    "path": "clip_file",
+    "label": "word_key",
+    "speaker": "speaker_id",
+    "source_parts": ["shard", "row_group", "row_index"],
+    "split": "split",
+    "class": "class",
+    "status": "needs_alignment"
+  },
+  "preserve_splits": true,
+  "accepted_statuses": ["no"],
+  "status_rejection_reasons": {"yes": "needs_alignment"},
+  "excluded_labels": ["abhi"],
+  "excluded_manifest_classes": ["unknown"],
+  "already_processed": true,
+  "augmentation": {"snr_db": null}
+}

@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "model_only": {
+      "median_ms": 2.1423,
+      "p95_ms": 3.599115
+    },
+    "end_to_end": {
+      "median_ms": 5.86515,
+      "p95_ms": 6.977545
+    },
+    "thread_limit": 1,
+    "batch_size": 1,
+    "warmup": 20,
+    "runs": 200
+  },
+  "cnn": {
+    "model_only": {
+      "median_ms": 6.20725,
+      "p95_ms": 7.020599999999999
+    },
+    "end_to_end": {
+      "median_ms": 10.7649,
+      "p95_ms": 17.835144999999947
+    },
+    "thread_limit": 1,
+    "batch_size": 1,
+    "warmup": 20,
+    "runs": 200
+  },
+  "cnn_aug": {
+    "model_only": {
+      "median_ms": 6.29425,
+      "p95_ms": 8.425834999999994
+    },
+    "end_to_end": {
+      "median_ms": 10.04085,
+      "p95_ms": 11.912059999999999
+    },
+    "thread_limit": 1,
+    "batch_size": 1,
+    "warmup": 20,
+    "runs": 200
+  },
+  "int8": {
+    "model_only": {
+      "median_ms": 2.3178,
+      "p95_ms": 2.7498099999999988
+    },
+    "end_to_end": {
+      "median_ms": 16.996299999999998,
+      "p95_ms": 53.91281499999999
+    },
+    "thread_limit": 1,
+    "batch_size": 1,
+    "warmup": 20,
+    "runs": 200
+  }
+}

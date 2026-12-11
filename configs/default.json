@@ -1,0 +1,25 @@
+{
+  "labels": {
+    "haan": ["हाँ", "हां"], "nahin": ["नहीं"], "ruko": ["रुको"], "shuru": ["शुरू"],
+    "band": ["बंद", "बन्द"], "abhi": ["अभी"], "achha": ["अच्छा"], "namaste": ["नमस्ते"],
+    "kya": ["क्या"], "dhanyavaad": ["धन्यवाद"],
+    "unknown": ["पानी", "किताब", "स्कूल", "ट्रेन", "खाना"], "silence": []
+  },
+  "non_commands": ["unknown", "silence"],
+  "columns": {"path": "path", "speaker": "speaker_id", "label": "label", "source": "source_id"},
+  "manifest_key": null,
+  "audio_root": ".",
+  "already_processed": false,
+  "seed": 42,
+  "audio": {"voice_rms": 0.008, "relative_voice_rms": 0.10, "clipping_fraction": 0.001, "min_voice_ms": 100, "min_voice_fraction": 0.12, "margin_ms": 20, "max_silence_active_fraction": 0.10},
+  "coverage": {"min_clips": 100, "min_speakers": 5, "cap": 30, "target_clips": 500, "target_min_clips": 300, "min_non_command_clips": 1, "min_non_command_speakers": 3},
+  "splits": [0.70, 0.15, 0.15],
+  "baseline": {"c_values": [0.1, 1.0, 10.0], "weighted": true, "max_iter": 1000},
+  "training": {"epochs": 50, "batch_size": 64, "lr": 0.001, "patience": 8, "weighted": true, "cpu_threads": 2},
+  "augmentation": {"gain_db": 4, "shift_ms": 70, "snr_db": [12, 28], "freq_mask": 5, "time_mask": 8},
+  "quantization": {"calibration_clips": 256, "backend": "auto"},
+  "thresholds": [0.0, 0.25, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85, 0.95],
+  "stream": {"stride_ms": 100, "min_windows": 2, "cooldown_ms": 500},
+  "benchmark": {"warmup": 20, "runs": 200}
+}
+

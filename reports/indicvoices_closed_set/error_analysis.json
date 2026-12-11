@@ -1,0 +1,367 @@
+{
+  "models": {
+    "baseline": {
+      "largest_confusions": [
+        {
+          "actual": "achha",
+          "prediction": "namaste",
+          "count": 11
+        },
+        {
+          "actual": "haan",
+          "prediction": "kya",
+          "count": 11
+        },
+        {
+          "actual": "shuru",
+          "prediction": "ruko",
+          "count": 9
+        },
+        {
+          "actual": "achha",
+          "prediction": "kya",
+          "count": 8
+        },
+        {
+          "actual": "achha",
+          "prediction": "dhanyavaad",
+          "count": 7
+        },
+        {
+          "actual": "ruko",
+          "prediction": "shuru",
+          "count": 7
+        },
+        {
+          "actual": "achha",
+          "prediction": "haan",
+          "count": 6
+        },
+        {
+          "actual": "nahin",
+          "prediction": "band",
+          "count": 6
+        },
+        {
+          "actual": "nahin",
+          "prediction": "dhanyavaad",
+          "count": 6
+        },
+        {
+          "actual": "namaste",
+          "prediction": "achha",
+          "count": 6
+        }
+      ],
+      "lowest_recall": [
+        {
+          "label": "dhanyavaad",
+          "recall": 0.5714285714285714,
+          "support": 14
+        },
+        {
+          "label": "kya",
+          "recall": 0.631578947368421,
+          "support": 19
+        },
+        {
+          "label": "namaste",
+          "recall": 0.631578947368421,
+          "support": 38
+        }
+      ],
+      "by_upstream_audio_flag": {
+        "ok": {
+          "clips": 427,
+          "errors": 134
+        },
+        "peaks_at_full_scale": {
+          "clips": 1,
+          "errors": 0
+        }
+      }
+    },
+    "cnn": {
+      "largest_confusions": [
+        {
+          "actual": "achha",
+          "prediction": "haan",
+          "count": 14
+        },
+        {
+          "actual": "haan",
+          "prediction": "kya",
+          "count": 14
+        },
+        {
+          "actual": "achha",
+          "prediction": "namaste",
+          "count": 12
+        },
+        {
+          "actual": "nahin",
+          "prediction": "haan",
+          "count": 9
+        },
+        {
+          "actual": "namaste",
+          "prediction": "achha",
+          "count": 8
+        },
+        {
+          "actual": "ruko",
+          "prediction": "shuru",
+          "count": 7
+        },
+        {
+          "actual": "achha",
+          "prediction": "dhanyavaad",
+          "count": 6
+        },
+        {
+          "actual": "haan",
+          "prediction": "nahin",
+          "count": 6
+        },
+        {
+          "actual": "ruko",
+          "prediction": "nahin",
+          "count": 6
+        },
+        {
+          "actual": "band",
+          "prediction": "nahin",
+          "count": 5
+        }
+      ],
+      "lowest_recall": [
+        {
+          "label": "namaste",
+          "recall": 0.5526315789473685,
+          "support": 38
+        },
+        {
+          "label": "dhanyavaad",
+          "recall": 0.5714285714285714,
+          "support": 14
+        },
+        {
+          "label": "achha",
+          "recall": 0.5842696629213483,
+          "support": 89
+        }
+      ],
+      "by_upstream_audio_flag": {
+        "ok": {
+          "clips": 427,
+          "errors": 142
+        },
+        "peaks_at_full_scale": {
+          "clips": 1,
+          "errors": 1
+        }
+      }
+    },
+    "cnn_aug": {
+      "largest_confusions": [
+        {
+          "actual": "haan",
+          "prediction": "kya",
+          "count": 17
+        },
+        {
+          "actual": "namaste",
+          "prediction": "achha",
+          "count": 10
+        },
+        {
+          "actual": "achha",
+          "prediction": "kya",
+          "count": 9
+        },
+        {
+          "actual": "achha",
+          "prediction": "namaste",
+          "count": 9
+        },
+        {
+          "actual": "achha",
+          "prediction": "haan",
+          "count": 8
+        },
+        {
+          "actual": "nahin",
+          "prediction": "haan",
+          "count": 8
+        },
+        {
+          "actual": "ruko",
+          "prediction": "band",
+          "count": 7
+        },
+        {
+          "actual": "nahin",
+          "prediction": "kya",
+          "count": 6
+        },
+        {
+          "actual": "haan",
+          "prediction": "nahin",
+          "count": 5
+        },
+        {
+          "actual": "nahin",
+          "prediction": "band",
+          "count": 5
+        }
+      ],
+      "lowest_recall": [
+        {
+          "label": "namaste",
+          "recall": 0.47368421052631576,
+          "support": 38
+        },
+        {
+          "label": "dhanyavaad",
+          "recall": 0.5,
+          "support": 14
+        },
+        {
+          "label": "haan",
+          "recall": 0.5797101449275363,
+          "support": 69
+        }
+      ],
+      "by_upstream_audio_flag": {
+        "ok": {
+          "clips": 427,
+          "errors": 155
+        },
+        "peaks_at_full_scale": {
+          "clips": 1,
+          "errors": 0
+        }
+      },
+      "paired_vs_unaugmented": {
+        "corrected": 20,
+        "new_errors": 32
+      }
+    },
+    "int8": {
+      "largest_confusions": [
+        {
+          "actual": "achha",
+          "prediction": "haan",
+          "count": 16
+        },
+        {
+          "actual": "achha",
+          "prediction": "namaste",
+          "count": 15
+        },
+        {
+          "actual": "haan",
+          "prediction": "kya",
+          "count": 11
+        },
+        {
+          "actual": "nahin",
+          "prediction": "haan",
+          "count": 10
+        },
+        {
+          "actual": "namaste",
+          "prediction": "achha",
+          "count": 8
+        },
+        {
+          "actual": "achha",
+          "prediction": "dhanyavaad",
+          "count": 7
+        },
+        {
+          "actual": "band",
+          "prediction": "nahin",
+          "count": 7
+        },
+        {
+          "actual": "ruko",
+          "prediction": "nahin",
+          "count": 7
+        },
+        {
+          "actual": "haan",
+          "prediction": "nahin",
+          "count": 6
+        },
+        {
+          "actual": "kya",
+          "prediction": "haan",
+          "count": 6
+        }
+      ],
+      "lowest_recall": [
+        {
+          "label": "achha",
+          "recall": 0.5280898876404494,
+          "support": 89
+        },
+        {
+          "label": "namaste",
+          "recall": 0.5526315789473685,
+          "support": 38
+        },
+        {
+          "label": "kya",
+          "recall": 0.5789473684210527,
+          "support": 19
+        }
+      ],
+      "by_upstream_audio_flag": {
+        "ok": {
+          "clips": 427,
+          "errors": 146
+        },
+        "peaks_at_full_scale": {
+          "clips": 1,
+          "errors": 1
+        }
+      }
+    }
+  },
+  "split_class_counts": {
+    "train": {
+      "haan": 332,
+      "nahin": 337,
+      "achha": 290,
+      "kya": 185,
+      "shuru": 194,
+      "dhanyavaad": 105,
+      "band": 203,
+      "ruko": 203,
+      "namaste": 204
+    },
+    "validation": {
+      "haan": 84,
+      "nahin": 85,
+      "achha": 82,
+      "kya": 44,
+      "shuru": 62,
+      "dhanyavaad": 25,
+      "band": 53,
+      "ruko": 52,
+      "namaste": 50
+    },
+    "test": {
+      "haan": 69,
+      "nahin": 72,
+      "achha": 89,
+      "kya": 19,
+      "shuru": 44,
+      "dhanyavaad": 14,
+      "band": 40,
+      "ruko": 43,
+      "namaste": 38
+    }
+  }
+}
